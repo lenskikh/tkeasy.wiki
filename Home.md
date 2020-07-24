@@ -16,4 +16,17 @@ You can add any own tkinter code just using `root`.<br/>
 For example `root.title("New Window")`<br/>
 or `root.geometry("300x300")`
 
+# Methods
+* buttons
+* labels
+* entryfield
+* checkbox
+* radiobox
+* dropdownlist
+* textarea
+* textareascroll
+* instertextarea
+* msgbox
+* msgboxwarning
+* msgboxask
 
