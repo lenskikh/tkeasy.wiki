@@ -1,3 +1,6 @@
+# About
+A wrapper that allows you to create gui applications very easily and with minimal python code.
+
 # Notice 
 tkeasy.py should be in folder where your code is located. 
 
