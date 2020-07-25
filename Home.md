@@ -17,7 +17,7 @@ For example `root.title("New Window")`<br/>
 or `root.geometry("300x300")`
 
 # Methods
-* buttons
+* button
 * labels
 * entryfield
 * checkbox
